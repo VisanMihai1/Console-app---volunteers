@@ -1,0 +1,19 @@
+aplicatie de gestiune voluntari
+
+Features:
+- abilitatea de a inregistra un voluntar
+- user access: voluntar, admin, coordonator de voluntari, etc
+- abilitatea de a crea noi evenimente (nume eveniment, necesar voluntari, roluri voluntari, ture, etc)
+- repartizare de ture
+- informatii voluntari (email, varsta, locuinta, user_id, etc)
+- rang voluntari
+- persistenta datelor in JSON
+- interfata consola (UI)
+- Managerii și Logica (Servicii & Colecții): Creăm listele de date și funcțiile care fac legăturile (ex: înscrierea unui voluntar la o tură).
+
+
+Capitolul 1: User access
+
+1. Pentru a crea "User access", vom implementa conceptul de mostenire (inheritance): clasa mare "user", iar de acolo vom avea clase mostenite, pentru functionalitatile fiecarui user
+
+2. Pentru roluri și ranguri, vom folosi Enums, care ne ajută să definim o listă fixă de opțiuni.
